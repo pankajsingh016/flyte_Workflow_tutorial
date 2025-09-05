@@ -1,0 +1,19 @@
+[project]
+name = "flyte-weather-pipeline"
+version = "0.1.0"
+description = "A Flyte project for weather data processing"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "flytekit",
+    "requests",
+    "pandas",
+    "uvicorn",
+    "fastapi",
+    "SQLAlchemy",
+    "pydantic"
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

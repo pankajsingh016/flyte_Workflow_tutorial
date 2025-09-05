@@ -1,0 +1,6 @@
+flytekit
+requests
+python-dotenv
+pandas
+sqlalchemy
+flytekitplugins-sqlalchemy
